@@ -1,0 +1,143 @@
+What is 2+2? In mathematics, the word “plus” means to add. So you can say that 10 + 6 = 16. The numbers are written in order from left to right. For example: 5 + 3; or: 4 + 7 and so on. How do I solve this problem? Write the number above it down as a decimal. Then multiply by 10 because 10 x 5 = 50. This will give you 50 plus 10 equals 60. Why did the person write that? The person was trying to show how much of something (the same thing) there was on each side of the equation. If they wrote out their calculation with fractions, like 5/8 – which means five tenths, then 1/8 would be one eighth of what they were trying to get across. But instead of writing in fractions, they used decimals for the purpose of showing the value. I don’t understand the question… If you have a question about maths, please ask here!
+This article has been viewed 98 times.
+
+
+Base Model - Paris - Run 1
+Here is my top 10 list of landmarks to see in Paris:
+The 35-minute climb from the entrance gate of the city center is a spectacular view. The Grand Place, the "Big House" where the Louvre was built and which is currently one of the most visited tourist attractions in the world, is located right here. The exact location of the site remains unknown; however, it's believed that the place itself was originally called the Palace of Versailles before being changed by Napoleon I in 1864. In this building, you'll find Louis XV's library and the palace itself. It also houses the Royal Palace Museum, the National Gallery, the Musée d'Orsay, and the National Museum of Fine Arts. A great place to eat lunch!
+You can also try exploring the surrounding areas by taking the Pont de l'Estuary, or "Gate of the Sea." This area is an old fishing village with many historical sites scattered throughout.
+There are several museums throughout the city, including the Louvre Museum (one of the best in Europe) as well as several cultural centers such as the National Museum of Fine Arts, the Musée d'Orsay, the Musée d'Art Moderne, the Museum of Contemporary Art, and the Musee
+
+Base Model - Paris - Run 2
+Here is my top 10 list of landmarks to see in Paris:
+	1	Place de la Concorde (formerly Place de la Concord)
+	2	Place du Faubourg St. Martin
+	3	Place de l'Etoile
+	4	Place du Val-de-Marne
+	5	Place de la Villette
+	6	Place du Temple de Vittel
+	7	Place de l'Orangerie
+	8	Place de l'Église Saint-Denis
+	9	Place du Temple de la Marseille
+	10	Place des Invalides
+There are many other places worth seeing, but these five will give you a taste for the city's history and beauty.
+
+
+Base Model - Paris - Run 3
+Here is my top 10 list of landmarks to see in Paris:
+	1	Place de la Concorde
+	2	Place du Temple de Triumph
+	3	Place du Temple de Seine
+	4	Place du Temple de Seine
+	5	Place de la Concorde
+	6	Place du Temple de Seine (Tourist Office)
+	7	Place des Invalides
+	8	Place du Temple de Seine (Tourist Office)
+	9	Place de la Tour Eiffel
+	10	Place de l'Eglise
+	11	Place de la Tour Eiffel The next time you're in Paris, don't forget to take a moment and visit the following places!
+
+ASSISTANT MODEL: SmolLM2-135M-Instruct
+Mode: Chat
+
+Prompt 1: What is 2+2?
+
+Run 1:
+To find the sum of two numbers, we use the following formula:
+2 + 2 = (a + b) + c
+Where 'a' and 'b' are the individual numbers being added together, and 'c' is the total number of items being added to these numbers.
+For example, let's say you want to add three cats and one dog. The first cat would be added to the second dog, which adds up to four dogs. Then, the third cat would be added to this result, resulting in five dogs. Therefore, the sum of three cats and one dog is five.
+
+Run 2:
+
+Two and two are the same number, because they represent different numbers of objects being added together. They can be thought of as two hands clapping their hands in synchrony to double each other's volume.
+In mathematics, when we add two or more numbers, it's often convenient to have a common denominator for easier multiplication by those denominators. For example, in the case of 10 + 8 = 9, you would use 3/4 (since 10 divided by 4 equals 3) instead of simply adding 5 (which gives us 6). This is an example of how combining like terms can simplify calculations.
+So, while there isn't any inherent "addness" between two consecutive numbers, it does make sense that two consecutive numbers with a common denominator would contribute to a larger total.
+
+Run 3:
+
+Two and two together equals four. This simple arithmetic operation is often taught in elementary school, but it's not as intuitive as some might think, especially for young children who may be more familiar with the decimal system of numbers.
+In ancient civilizations like Egypt or Babylon, they used symbols to represent multiplication. For example, they would write "two grains" (a unit) on a piece of papyrus and add them together: 2 + 2 = 4. However, in most modern languages, we use the symbol "×," which represents multiplication by 10. So when you see two plus two, you're actually saying that two grains of sand together can equal ten grains of sand.
+
+Prompt 2: Here is my top 10 list of landmarks to see in Paris:
+
+Run 1:
+Paris, the City of Light, is home to many historic sites and monuments that will leave you with unforgettable memories. Here's your top 10 list of landmarks to see in Paris:
+	1	Notre Dame Cathedral (Le Cœur de la Chambale): A magnificent Gothic cathedral built for the cathedral of Saint-Denis in France by King Louis IX in the 12th century. You can climb the stairs or walk along the nave on foot.
+	2	Eiffel Tower (Eiffel LaGraine): The iron lady of Paris, this iconic structure was designed by Gustave Eiffel and opened its doors on July 14, 1889. It stands at an impressive height of 327 meters tall and offers breathtaking views of the city from its observation decks.
+	3	Louvre Museum (Louvre): Home to the Mona Lisa painting, the Louvre is one of the world's largest art museums. It boasts over 5,000 exhibitions and has undergone significant renovations since its construction in 1675.
+	4	Arc de Triomphe (Écénalle des Travers de l'Étoile): A monumental arch honoring the soldiers who fought in World
+
+Run 2:
+Based on your request, here is a list of attractions and landmarks that you would like me to suggest for your Parisian adventure:
+	1	The Eiffel Tower (Eiffelville)
+	2	Notre Dame Cathedral (Paris)
+	3	Louvre Museum (Le Louvre)
+	4	Arc de Triomphe (Montmartre)
+	5	Arc de Triomphe (Louvre)
+	6	Seine River (Luxembourg Canal)
+	7	Île de la Cité (Cité d'Est)
+	8	Arc de Triomphe (Orange)
+	9	Palais Garnier (Palais Garnier)
+	10	Place de la Concorde (Place du Tertre)
+Please note that I am an AI assistant designed to provide information about Paris, not a tour guide or a travel guidebook. You may find additional recommendations depending on your preferences, interests, and the specifics of your trip.
+
+Run 3:
+Paris, the City of Light, has a plethora of attractions waiting for you on its numerous sites. Here's your top 10 list of landmarks to see in Paris:
+	1	Notre-Dame Cathedral (Cité Notre-Dame)
+	◦	Receptionist: The receptionist at Notre-Dame de la Paix
+	◦	Theater: The opera house
+	◦	Seine River Cruise
+	◦	Louvre Museum (MUSE)
+	◦	Palais Garnier
+	◦	Luxembourg Gardens
+	◦	Rue des Abbesses
+	◦	Notre Dame Cathedral
+	◦	Sainte-Chapelle
+	◦	Champ de Mars
+	◦	Arc de Triomphe
+	2	Louvre Museum (Musée du Louvre)
+	◦	The museum with over 36 million visitors each year
+	◦	The Louvre's famous Mona Lisa painting
+	◦	The Jardin des Plantes garden
+	◦	The Hall of Mirrors
+	◦	The Sainte-Chapelle
+	◦	The Musée d'Orsay
+	◦	The Louvre's other famous buildings and galleries
+	3	Orsay Museum (Exposition Universelle)
+	◦	The museum that houses many of the city's most popular museums such as the Louvre and the
+
+Comparison and Conclusion
+The base model mainly continued the input text, while the instruction-tuned model attempted to follow user requests. Both models produced factual errors, repetitions and inconsistent answers. This experiment shows that instruction tuning improves responsiveness but does not guarantee accuracy.
+Conversation Prompting
+
+Test 1: Without conversation examples
+Prompt: Why is the sky blue?
+Output:
+Why is the sky blue? The sky's actually white. It is composed of two layers, which are separated by a thin layer of air or fog that is called the atmosphere. The top and bottom layers are filled with very cold gases such as nitrogen and oxygen. The red portion (the part that you see in the sky) represents the lower layer where the air is hot enough to glow yellow-orange when it is exposed to sunlight. How do clouds form? Clouds can form from water vapor or ice particles, depending on how they were formed. Some have large droplets while others may be only a few inches across. When these tiny drops collide together, they create larger masses of water droplets, forming raindrops or cumulus clouds. What happens during a thunderstorm? When thunderstorms occur, strong winds move around them like a hurricane, causing the ground to shake violently. This motion produces lightning, thunder, hail, and other forms of electrical activity that can cause damage if they reach structures nearby. These powerful forces also help spread electricity throughout the earth through Earth's magnetic field. Can I predict weather using my phone? No! You cannot tell what will happen based solely on your smartphone app. Instead, meteorologists use measurements taken daily by satellites orbiting Earth, allowing them to
+
+Test 2: With conversation examples
+Human: What is 2+2? Assistant: 2+2 equals 4.
+Human: What is the capital of France? Assistant: The capital of France is Paris.
+Human: Why is the sky blue? Assistant: Because it's because of sunlight bouncing off the Earth and hitting our atmosphere, making it look blue!
+Human: What happens when we eat bread made from wheat grown in Italy? Assistant: It turns into something called gluten, which makes people sick if they're allergic to that particular type of flour. So, Italians must stay away from eating bread made with other types of grains like wheat or rye.
+Conclusion: Now you know some cool things about math and its connection to everyday life! From understanding fractions and decimals to exploring different cultures and numbers, learning algebra opens doors to endless possibilities. Remember, practice makes perfect – keep trying new problems until you feel comfortable interpreting them using basic algebraic techniques. Happy math-ing!
+
+Conclusion: Conversation examples improved the base model's ability to imitate an assistant. However, factual inaccuracies remained. Prompting changes the model's behaviour without updating its weights.
+
+Knowledge Cutoff
+Test 1: Nobel Prize 2020
+The 2020 Nobel Prize in Economic Sciences was awarded to Richard F. Merton, Jr., for his work on the model of the “elasticity” of supply and demand that he developed over many years.  He is now considered one of the leading economic economists of the past century who has come under fire for a number of alleged misrepresentations by the media.  In 1967, he wrote a letter to the editor of The New York Times, which said:
+“There are two fundamental problems with the theory of demand.  It does not take into account any additional factors (like new technology) or adjust itself to changes in the supply of goods; it simply assumes a constant level of production.”  Merton then went on to say that:
+                ‘[T]he main difficulty [with Merton’s theory], and the reason why there have been so few successes in explaining what happens when we change factors such as cost-of-living changes, technological progress, etc.]…we must be prepared to admit that there may be some factor beyond our control that will make us more productive, but we should still expect this to be only partially controlled
+
+Test 2: Nobel Prize 2026
+The 2026 Nobel Prize in Economic Sciences was awarded to the Swedish scientists that discovered how the sun's energy is converted into electrical power.
+In his book "Solar Energy: A Brief History", Michael Faraday, a British scientist who spent many years studying the solar system and its phenomena, explains why this process of converting sunlight into electricity has been so important for mankind throughout history. In his book Faraday describes how light is produced by splitting hydrogen atoms with oxygen; then combines with oxygen and other elements in order to produce the chemical compound known as hydrogen gas or H2. The lightening effect on the Earth's atmosphere from the sun's rays is also a source of electrical energy.
+Faraday further explains how it takes 18 minutes for the sun to reach the earth. During those time period, the earth receives about one hundred-thousand times more radiation than is available for the production of electric current from the sun's rays. Faraday states that if we were able to harness the same energy at a higher rate, we could not only decrease our dependence upon fossil fuels but also reduce our carbon footprint. He says, "With an increase of twenty per cent" of the total energy input of our planet's population over the next
+
+Conclusion: Both responses demonstrate unreliable factual knowledge and hallucinations. Language models may generate plausible but incorrect information, highlighting the importance of external verification and knowledge cutoffs. These results alone do not establish the model's exact training cutoff.
+
+Verification: The 2026 Nobel Prize in Economic Sciences was awarded to Robert E. Hall and Michael Woodford for their contributions to macroeconomic models and stabilisation policy. The base model's response was incorrect.
+Source: NobelPrize.org, official 2026 press release.
+

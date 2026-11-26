@@ -1,0 +1,88 @@
+Business calculation question:
+A retailer buys 1,247 units at €38.75 each. It sells 83% of them, rounded down to whole units, at €64.90 each with a 12% discount. Customers return 7% of the sold units, rounded down, for full refunds; those units cannot be resold. Unsold units sell for €21.40 each. Shipping costs €2.85 per unit originally bought, and fixed costs are €6,730. What is the final profit? Round only the final amount to two decimals.
+
+Test 1 — Instant model: Final answer recorded: €930.46
+
+Test 2 — Instant model with calculation
+1. **Units sold:** \\(\lfloor 1,247 \times 0.83 \rfloor = 1,035\\)
+2. **Discounted selling price:** \\(€64.90 \times 0.88 = €57.112\\)
+3. **Returned units:** \\(\lfloor 1,035 \times 0.07 \rfloor = 72\\)
+4. **Net units sold:** \\(1,035-72=963\\)
+5. **Unsold units:** \\(1,247-1,035=212\\)
+
+6) **Revenue from net sales:** \\(963 \times €57.112 = €54,998.856\\)
+7) **Revenue from unsold units:** \\(212 \times €21.40 = €4,536.80\\)
+8) **Total revenue:** \\(€54,998.856+€4,536.80=€59,535.656\\)
+9) **Purchase costs:** \\(1,247 \times €38.75=€48,321.25\\)
+10) **Shipping costs:** \\(1,247 \times €2.85=€3,553.95\\)
+11) **Total costs:** \\(€48,321.25+€3,553.95+€6,730=€58,605.20\\)
+12) **Profit:** \\(€59,535.656-€58,605.20=€930.456\\)
+
+**Final profit: €930.46**
+
+Test 3 — Thinking model : €930.46
+
+Test 4 — Thinking model with calculation
+### **1. Calculate units sold and returned**
+
+- Units sold: \\(\lfloor1,247 \times 0.83\rfloor=1,035\\)
+- Returned units: \\(\lfloor1,035 \times 0.07\rfloor=72\\)
+- Net units sold: \\(1,035-72=963\\)
+- Unsold units: \\(1,247-1,035=212\\)
+
+### **2. Calculate total revenue**
+
+Discounted selling price:
+
+\\[ 64.90\times(1-0.12)=€57.112 \\]
+
+Revenue from net sales:
+
+\\[ 963\times57.112=€54,998.856 \\]
+
+Revenue from unsold units:
+
+\\[ 212\times21.40=€4,536.80 \\]
+
+Total revenue:
+
+\\[ 54,998.856+4,536.80=€59,535.656 \\]
+
+### **3. Calculate total costs**
+
+Purchase costs:
+
+\\[ 1,247\times38.75=€48,321.25 \\]
+
+Shipping costs:
+
+\\[ 1,247\times2.85=€3,553.95 \\]
+
+Total costs, including fixed costs:
+
+\\[ 48,321.25+3,553.95+6,730=€58,605.20 \\]
+
+### **4. Calculate final profit**
+
+\\[ 59,535.656-58,605.20=€930.456 \\]
+
+**Final profit: €930.46**
+
+Independent verification: verified the calculation using executed Python code.
+Calculation	Verified result
+Units sold	1,035
+Returned units	72
+Net units sold	963
+Unsold units	212
+Total revenue	€59,535.656
+Total costs	€58,605.20
+Final profit	€930.46
+
+2. Comparison
+Test	Mode	Result	Accuracy
+1	Instant — Final answer	€930.46	Correct
+2	Instant — Calculation	€930.46	Correct
+3	Thinking — Final answer	€930.46	Correct
+4	Thinking — Calculation	€930.46	Correct
+
+Conclusion: Both thinking and non-thinking modes produced the correct final profit. Requesting calculations improved transparency but did not change accuracy. No significant difference was observed in this experiment, although one calculation is insufficient to establish overall model performance.
